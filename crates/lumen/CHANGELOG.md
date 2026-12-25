@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.15](https://github.com/lucid-softworks/lumen/compare/v0.1.14...v0.1.15) - 2026-12-25
+
+### Fixed
+
+- *(intl)* format Swahili units and currency spacing ([#1174](https://github.com/lucid-softworks/lumen/pull/1174))
+- *(intl)* use en-001 list patterns outside American English ([#1176](https://github.com/lucid-softworks/lumen/pull/1176))
+
 ## [0.1.14](https://github.com/lucid-softworks/lumen/compare/v0.1.13...v0.1.14) - 2026-12-25
 
 ### Added
